@@ -1,0 +1,2 @@
+# minimal-repo-manifest
+repo
